@@ -24,3 +24,9 @@ env/
 # Personal financial data
 data/*.csv
 powerbi_exports/*.csv
+
+powerbi_exports/*.csv
+data/*.csv
+
+# Keep Power BI exports private
+powerbi_exports/
